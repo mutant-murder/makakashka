@@ -1,0 +1,13 @@
+Описание: вообще в идеале написать веб приложение, типо игрульки в которую добавлю ИИ,
+или там собирает табличные данные попутно изучая ML
+
+1. Библиотека NumPy  		[not]
+2. Библиотека Pandas 		[not]
+3. Библиотека scikit-learn      [not]
+4. PyTorch			[not]
+
+Gihub:
+https://github.com/microsoft/Data-Science-For-Beginners.git
+https://github.com/jakevdp/PythonDataScienceHandbook.git
+https://github.com/DataTalksClub/data-engineering-zoomcamp.git
+https://github.com/Avik-Jain/100-Days-Of-ML-Code.git

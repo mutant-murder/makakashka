@@ -11,3 +11,310 @@ https://github.com/microsoft/Data-Science-For-Beginners.git
 https://github.com/jakevdp/PythonDataScienceHandbook.git
 https://github.com/DataTalksClub/data-engineering-zoomcamp.git
 https://github.com/Avik-Jain/100-Days-Of-ML-Code.git
+
+Часть I. Machine Learning
+Это фундамент. Не пропускай его, даже если в будущем захочешь заниматься преимущественно генеративным AI.
+
+1. Machine Learning Fundamentals
+Основные понятия:
+- Artificial Intelligence, Machine Learning, Deep Learning.
+- Supervised Learning.
+- Unsupervised Learning.
+- Semi-Supervised Learning.
+- Reinforcement Learning.
+- Classification.
+- Regression.
+- Clustering.
+- Training, Validation, Test.
+- Features и Labels.
+- Generalization.
+- Overfitting и Underfitting.
+- Bias-Variance Tradeoff.
+- Data Leakage.
+
+3. Data Science и Data Engineering Basics
+Работа с данными
+- NumPy.
+- Pandas.
+- Polars — дополнительно.
+- Matplotlib.
+- Seaborn.
+- Plotly.
+- Jupyter Notebook.
+Обработка данных
+- Data Cleaning.
+- Missing Values.
+- Outliers.
+- Data Normalization.
+- Standardization.
+- Encoding.
+- Feature Selection.
+- Feature Engineering.
+- Exploratory Data Analysis.
+Базы данных
+- SQL.
+- PostgreSQL.
+- Joins.
+- Aggregations.
+- Window Functions.
+- Индексы.
+- Основы NoSQL.
+Data Engineering
+- ETL / ELT.
+- Data Pipelines.
+- Batch Processing.
+- Streaming Basics.
+- Apache Airflow.
+- Apache Kafka — основы.
+
+4. Classical Machine Learning Algorithms
+Regression
+- Linear Regression.
+- Polynomial Regression.
+- Ridge Regression.
+- Lasso Regression.
+- Elastic Net.
+Classification
+- Logistic Regression.
+- K-Nearest Neighbors.
+- Naive Bayes.
+- Decision Trees.
+- Random Forest.
+- Support Vector Machines.
+Ensemble Learning
+- Bagging.
+- Boosting.
+- AdaBoost.
+- Gradient Boosting.
+- XGBoost.
+- LightGBM.
+- CatBoost.
+Clustering
+- K-Means.
+- Hierarchical Clustering.
+- DBSCAN.
+- Gaussian Mixture Models.
+Dimensionality Reduction
+- PCA.
+- t-SNE.
+- UMAP.
+Оценка моделей
+- Accuracy.
+- Precision.
+- Recall.
+- F1-Score.
+- Confusion Matrix.
+- ROC-AUC.
+- PR-AUC.
+- Cross-validation.
+- Hyperparameter Tuning.
+- Grid Search.
+- Random Search.
+- Optuna.
+
+5. Deep Learning
+Основы нейронных сетей
+- Perceptron.
+- Artificial Neural Networks.
+- Neurons и Layers.
+- Weights и Biases.
+- Forward Propagation.
+- Backpropagation.
+- Activation Functions.
+- Loss Functions.
+- Optimizers.
+- Regularization.
+- Dropout.
+- Batch Normalization.
+- Learning Rate Scheduling.
+Архитектуры
+- MLP.
+- CNN.
+- RNN.
+- LSTM.
+- GRU.
+- Autoencoders.
+- Transformers.
+Продвинутые темы
+- Transfer Learning.
+- Fine-tuning.
+- Attention Mechanism.
+- Self-Attention.
+- Positional Encoding.
+- Embeddings.
+- Model Quantization.
+- Pruning.
+- Knowledge Distillation.
+Фреймворки
+- PyTorch — основной.
+- TensorFlow / Keras — познакомиться дополнительно.
+
+Часть II. Современный Artificial Intelligence
+Теперь переходим от классического ML к генеративному AI и интеллектуальным системам.
+6. Natural Language Processing (NLP)
+Классический NLP
+- Text Preprocessing.
+- Tokenization.
+- Stemming.
+- Lemmatization.
+- Stop Words.
+- Bag of Words.
+- TF-IDF.
+- Word2Vec.
+- GloVe.
+Современный NLP
+- Contextual Embeddings.
+- Language Modeling.
+- Sequence-to-Sequence.
+- Attention.
+- Transformers.
+- BERT.
+- GPT Architecture.
+- Encoder / Decoder.
+
+7. Large Language Models (LLM)
+Теория LLM
+- Что такое LLM.
+- Transformer Architecture.
+- Tokenization.
+- Context Window.
+- Embeddings.
+- Attention Mechanism.
+- Self-Attention.
+- Positional Encoding.
+- Pretraining.
+- Instruction Tuning.
+- RLHF.
+- DPO.
+- Inference.
+Работа с моделями
+- OpenAI API.
+- Hugging Face Transformers.
+- Open-source LLM.
+- Локальный запуск моделей.
+- Model Quantization.
+- vLLM.
+- Ollama.
+Улучшение моделей
+- Prompt Engineering.
+- Few-shot Learning.
+- Fine-tuning.
+- LoRA.
+- QLoRA.
+- PEFT.
+
+8. RAG — Retrieval-Augmented Generation
+RAG — архитектура, позволяющая LLM использовать внешние документы и базы знаний.
+Что изучить
+- RAG Architecture.
+- Document Loaders.
+- Chunking.
+- Text Embeddings.
+- Vector Search.
+- Semantic Search.
+- Similarity Search.
+- Vector Databases.
+- Metadata Filtering.
+- Hybrid Search.
+- Reranking.
+- Query Transformation.
+- Context Retrieval.
+- RAG Evaluation.
+- Advanced RAG.
+Инструменты
+- FAISS.
+- Chroma.
+- Qdrant.
+- Pinecone.
+- LangChain.
+- LlamaIndex.
+
+9. AI Agents и Agentic AI
+Основы
+- Agent Architecture.
+- Agent Loop.
+- Planning.
+- Reasoning.
+- Memory.
+- Tool Calling.
+- Function Calling.
+- State Management.
+- Reflection.
+- Human-in-the-Loop.
+Продвинутые темы
+- Multi-Agent Systems.
+- Agent Orchestration.
+- Agentic Workflows.
+- Planning and Execution.
+- Agent Evaluation.
+- Guardrails.
+- Reliability.
+Инструменты
+- LangGraph.
+- LangChain.
+- AutoGen.
+- CrewAI.
+- MCP (Model Context Protocol).
+
+10. Computer Vision
+Image Processing.
+Image Classification.
+Object Detection.
+Image Segmentation.
+CNN Architectures.
+YOLO.
+ResNet.
+Vision Transformers.
+OpenCV.
+Image Embeddings.
+Multimodal Models.
+
+11. MLOps и AI Engineering
+Backend
+- FastAPI.
+- REST API.
+- Pydantic.
+- Async Python.
+- PostgreSQL.
+- Redis.
+MLOps
+- MLflow.
+- DVC.
+- Experiment Tracking.
+- Model Registry.
+- Model Versioning.
+- Model Monitoring.
+- Data Drift.
+- Model Drift.
+DevOps
+- Docker.
+- Docker Compose.
+- GitHub Actions.
+- CI/CD.
+- Linux.
+- Kubernetes — основы.
+- Cloud Infrastructure.
+AI Deployment
+- Model Serving.
+- Batch Inference.
+- Real-time Inference.
+- API Integration.
+- GPU Inference.
+- Scaling.
+- Logging.
+- Observability.
+
+12. AI Security
+Adversarial Machine Learning.
+Adversarial Attacks.
+Data Poisoning.
+Model Inversion.
+Membership Inference.
+Model Extraction.
+Prompt Injection.
+Jailbreaking.
+RAG Security.
+LLM Data Leakage.
+AI Agent Security.
+Model Supply Chain Security.
+OWASP Top 10 for LLM Applications.
